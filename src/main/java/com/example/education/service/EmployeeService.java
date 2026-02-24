@@ -48,56 +48,5 @@ public class EmployeeService {
         employeeRepository.deleteById(id);
     }
 }
-//
-//package com.example.education.service;
-//
-//import java.util.ArrayList;
-//import java.util.HashMap;
-//import java.util.List;
-//import java.util.Map;
-//import java.util.UUID;
-//
-//import org.springframework.stereotype.Service;
-//
-//import com.example.education.entity.Employee;
-//
-//@Service
-//public class EmployeeService {
-//
-//    // Fake in-memory database
-//    private final Map<String, Employee> fakeDb = new HashMap<>();
-//
-//    // CREATE
-//    public Employee createEmployee(Employee employee) {
-//        if (employee.getId() == null || employee.getId().isEmpty()) {
-//            employee.setId(UUID.randomUUID().toString()); // auto-generate ID
-//        }
-//        fakeDb.put(employee.getId(), employee);
-//        return employee;
-//    }
-//
-//    // READ all
-//    public List<Employee> getAllEmployee() {
-//        return new ArrayList<>(fakeDb.values());
-//    }
-//
-//    // READ by ID
-//    public Employee employeeById(String id) {
-//        return fakeDb.get(id);
-//    }
-//
-//    // UPDATE
-//    public Employee updateEmployee(Employee employee) {
-//        if (employee.getId() == null || !fakeDb.containsKey(employee.getId())) {
-//            throw new RuntimeException("Employee not found for update!");
-//        }
-//        fakeDb.put(employee.getId(), employee);
-//        return employee;
-//    }
-//
-//    // DELETE
-//    public void deleteEmployee(String id) {
-//        fakeDb.remove(id);
-//    }
-//}
+
 
